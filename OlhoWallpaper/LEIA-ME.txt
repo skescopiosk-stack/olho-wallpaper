@@ -1,0 +1,101 @@
+OLHO DEDSEC - LIVE WALLPAPER PARA ANDROID (Samsung A05)
+=========================================================
+
+O QUE É
+--------
+Um papel de parede animado: um olho estilo "hacker" que acompanha o dedo
+quando você toca na tela inicial, pisca sozinho de vez em quando, e se
+você tocar bem em cima do olho ele reage (pisca rápido, dilata a pupila
+e mostra "TE VEJO" por um instante).
+
+O código usa as APIs padrão do Android (desenho em Canvas, tamanho de
+tela lido automaticamente em onSurfaceChanged), então funciona em
+qualquer aparelho, incluindo o Galaxy A05 - ele se ajusta sozinho ao
+tamanho da tela do seu celular, não precisa de nada específico pra ele.
+
+Uma vez definido, ele fica como papel de parede normalmente, igual
+qualquer outro - inclusive depois de reiniciar o celular. Pra trocar ou
+remover, é só ir em Configurações > Papel de parede e estilo, como com
+qualquer papel de parede. Nada no app impede isso.
+
+LIMITAÇÃO NORMAL DO ANDROID (não é bug)
+-----------------------------------------
+O toque só chega até o papel de parede em áreas VAZIAS da tela inicial
+(sem ícone ou widget em cima). Isso vale pra qualquer live wallpaper,
+não dá pra contornar. Na tela de bloqueio, a maioria dos launchers
+também não repassa o toque.
+
+
+COMO GERAR O APK SEM INSTALAR ANDROID STUDIO
+===============================================
+A ideia: o GitHub compila o APK pra você, de graça, nos servidores
+dele. Você só usa o navegador no computador (ou até no celular) e no
+fim baixa um arquivo .apk pronto pra instalar.
+
+Passo 1 - Criar conta no GitHub (se não tiver)
+------------------------------------------------
+Vá em https://github.com/signup e crie uma conta grátis.
+
+Passo 2 - Criar um repositório novo
+--------------------------------------
+1. Clique no "+" no canto superior direito > "New repository".
+2. Dê um nome, por exemplo "olho-wallpaper".
+3. Pode deixar como "Private". Clique em "Create repository".
+
+Passo 3 - Enviar os arquivos do projeto
+-------------------------------------------
+1. Descompacte o OlhoWallpaper.zip no seu computador.
+2. Na página do repositório recém-criado, clique no link
+   "uploading an existing file" (ou vá em "Add file" > "Upload files").
+3. Arraste a PASTA "OlhoWallpaper" inteira (com tudo dentro) pra dentro
+   da área de upload do navegador. Espere carregar tudo.
+4. Role pra baixo e clique em "Commit changes".
+
+   Importante: o projeto tem uma pasta oculta chamada ".github" (com o
+   arquivo que ensina o GitHub a compilar o APK). Confirme que ela foi
+   enviada junto - no Windows/Mac, pastas que começam com ponto às vezes
+   ficam escondidas no explorador de arquivos. Se o "Upload files" não
+   pegar ela, você pode criar manualmente: em "Add file" > "Create new
+   file", digite o caminho ".github/workflows/build.yml" e cole o
+   conteúdo do arquivo de mesmo nome que veio neste zip.
+
+Passo 4 - Deixar o GitHub compilar
+--------------------------------------
+Assim que você confirma o upload (commit), o GitHub já começa a
+compilar sozinho. Pra acompanhar:
+1. Clique na aba "Actions" no topo do repositório.
+2. Vai aparecer uma execução chamada "Gerar APK" com uma bolinha
+   amarela (rodando) - espere virar um check verde (geralmente 2 a 5
+   minutos).
+
+Passo 5 - Baixar o APK pronto
+----------------------------------
+1. Clique em cima da execução que terminou com check verde.
+2. Role até o final da página, na seção "Artifacts".
+3. Clique em "OlhoDedSec-apk" pra baixar - vem um .zip pequeno com o
+   app-debug.apk dentro.
+
+Passo 6 - Levar o APK pro celular e instalar
+--------------------------------------------------
+1. Descompacte esse zipzinho pra pegar o arquivo "app-debug.apk".
+2. Mande ele pro seu Galaxy A05 (por e-mail pra você mesmo, Google
+   Drive, WhatsApp Web, cabo USB - o que for mais fácil).
+3. No celular, abra o arquivo .apk pelo gerenciador de arquivos.
+4. O Android vai pedir permissão pra instalar "de fontes desconhecidas"
+   - é normal pra qualquer apk fora da Play Store, autorize só desta
+   vez (ou só pro app que você usou pra abrir o arquivo).
+5. Toque em "Instalar".
+
+Passo 7 - Ativar o papel de parede
+----------------------------------------
+Abra o app "Olho DedSec" no celular, toque em "Definir como papel de
+parede" e confirme na tela seguinte.
+
+Pronto - nenhum programa precisou ser instalado no computador, só o
+navegador.
+
+
+ALTERNATIVA: ANDROID STUDIO (se mudar de ideia)
+===================================================
+Se um dia preferir compilar direto conectando o celular no PC por USB,
+o LEIA-ME original com esse passo a passo está disponível - é só pedir.
